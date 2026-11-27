@@ -39,7 +39,7 @@ def frame_svg(shot, scene, bible=None) -> str:
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
         f'<rect width="{W}" height="{H}" fill="{sky}"/>',
         f'<circle cx="400" cy="55" r="28" fill="{celestial}"/>',
-        f'<rect y="190" width="{W}" height="{80}" fill="{ground}"/>',
+        f'<rect y="190" width="{W}" height="80" fill="{ground}"/>',
     ]
     # One silhouette per character, coloured from the bible palette.
     for i, name in enumerate(shot.characters):
