@@ -75,7 +75,7 @@ ai-film-pipeline/
 │   ├── story.py             # beats
 │   ├── director.py          # shots
 │   ├── critic.py            # rubric + revise
-│   ├── script.py             # screenplay
+│   ├── script.py            # screenplay
 │   ├── audio.py             # score synthesis
 │   ├── subtitles.py         # SRT
 │   ├── storyboard.py        # SVG frames + HTML wall
