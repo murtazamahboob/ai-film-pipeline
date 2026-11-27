@@ -68,7 +68,6 @@ def test_continuity_passes_for_a_clean_sequel():
     assert mem.check_continuity(cand) == []
 
 
-
 def test_pipeline_demo_is_fully_deterministic():
     first = run_pipeline(IDEA)
     second = run_pipeline(IDEA)
